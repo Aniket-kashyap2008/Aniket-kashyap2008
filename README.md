@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Aniket Kashyap 👋
 
-<!--
-**Aniket-kashyap2008/Aniket-kashyap2008** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science Engineering Student  
+💻 Currently learning C++ and building practical projects  
+🧠 Exploring Cybersecurity and Artificial Intelligence  
+🚀 Focused on improving my programming and problem-solving skills
 
-Here are some ideas to get you started:
+## 🛠️ Currently Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- C++
+- Object-Oriented Programming
+- Problem Solving
+- Git & GitHub
+- Data Structures & Algorithms
+
+## 📌 Projects
+
+### Student Management System
+A console-based C++ project built to practice programming concepts and develop a practical application.
+
+## 🎯 Current Focus
+
+- Strengthening my C++ fundamentals
+- Building practical projects
+- Learning software development workflows
+- Exploring Cybersecurity and AI
+
+---
+
+> Learning, building, and improving — one project at a time.
