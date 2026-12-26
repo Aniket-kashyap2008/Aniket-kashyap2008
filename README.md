@@ -1,7 +1,7 @@
 # Hi, I'm Aniket Kashyap 👋
 
 🎓 B.Tech Computer Science Engineering Student  
-💻 Currently learning C++ and building practical projects  
+💻 Currently learning C++ , python and building practical projects  
 🧠 Exploring Cybersecurity and Artificial Intelligence  
 🚀 Focused on improving my programming and problem-solving skills
 
